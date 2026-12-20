@@ -42,3 +42,12 @@ SELECT
 FROM financial_transactions
 GROUP BY EXTRACT(MONTH FROM transaction_date)
 ORDER BY transaction_month;
+
+-- 6. Monthly transaction analysis
+
+SELECT
+    EXTRACT(MONTH FROM transaction_date) AS transaction_month,
+    SUM(amount) AS total_amount
+FROM financial_transactions
+GROUP BY EXTRACT(MONTH FROM transaction_date)
+ORDER BY transaction_month;
