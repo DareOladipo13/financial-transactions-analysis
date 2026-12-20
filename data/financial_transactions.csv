@@ -1,0 +1,4 @@
+transaction_id,transaction_date,transaction_type,category,amount,description
+1,2026-01-05,Income,Sales,15000,Product sales
+2,2026-01-08,Expense,Rent,2500,Office rent
+3,2026-01-12,Income,Services,8000,Consulting revenue
