@@ -51,3 +51,13 @@ SELECT
 FROM financial_transactions
 GROUP BY EXTRACT(MONTH FROM transaction_date)
 ORDER BY transaction_month;
+
+-- 7. Monthly income analysis
+
+SELECT
+    EXTRACT(MONTH FROM transaction_date) AS transaction_month,
+    SUM(amount) AS total_income
+FROM financial_transactions
+WHERE transaction_type = 'Income'
+GROUP BY EXTRACT(MONTH FROM transaction_date)
+ORDER BY transaction_month;
