@@ -61,3 +61,13 @@ FROM financial_transactions
 WHERE transaction_type = 'Income'
 GROUP BY EXTRACT(MONTH FROM transaction_date)
 ORDER BY transaction_month;
+
+-- 8. Monthly expense analysis
+
+SELECT
+    EXTRACT(MONTH FROM transaction_date) AS transaction_month,
+    SUM(amount) AS total_expenses
+FROM financial_transactions
+WHERE transaction_type = 'Expense'
+GROUP BY EXTRACT(MONTH FROM transaction_date)
+ORDER BY transaction_month;
