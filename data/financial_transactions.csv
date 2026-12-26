@@ -1,5 +1,5 @@
 transaction_id,transaction_date,transaction_type,category,amount,description
-transaction_id	transaction_date	transaction_type	category	amount	description
+transaction_id,transaction_date,transaction_type,category,amount,description
 1	9/19/2026	Expense	Utilities	878.34	Internet and utilities
 2	11/2/2026	Income	Consulting	6180.21	Advisory project
 3	10/20/2026	Expense	Software	560.18	Software subscription
