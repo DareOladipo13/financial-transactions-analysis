@@ -1,5 +1,4 @@
 transaction_id,transaction_date,transaction_type,category,amount,description
-transaction_id,transaction_date,transaction_type,category,amount,description
 1,2026-09-19,Expense,Utilities,878.34,Internet and utilities
 2,2026-11-02,Income,Consulting,6180.21,Advisory project
 3,2026-10-20,Expense,Software,560.18,Software subscription
