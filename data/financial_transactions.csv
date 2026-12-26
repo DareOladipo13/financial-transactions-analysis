@@ -1,202 +1,212 @@
 transaction_id,transaction_date,transaction_type,category,amount,description
 transaction_id,transaction_date,transaction_type,category,amount,description
-1	9/19/2026	Expense	Utilities	878.34	Internet and utilities
-2	11/2/2026	Income	Consulting	6180.21	Advisory project
-3	10/20/2026	Expense	Software	560.18	Software subscription
-4	6/19/2026	Income	Services	7242.92	Project service revenue
-5	1/18/2026	Income	Sales	7940.59	Online product sales
-6	8/1/2026	Income	Sales	3831.13	Retail sales
-7	8/26/2026	Income	Services	7748.97	Project service revenue
-8	2/14/2026	Expense	Utilities	789.9	Internet and utilities
-9	7/13/2026	Expense	Salaries	8822.04	Employee compensation
-10	5/26/2026	Expense	Salaries	10895.05	Employee compensation
-11	7/10/2026	Income	Consulting	5250.67	Consulting engagement
-12	2/19/2026	Income	Sales	3952.03	Wholesale order
-13	11/26/2026	Expense	Transport	408.85	Business travel
-14	11/16/2026	Expense	Marketing	948.78	Digital advertising
-15	2/18/2026	Expense	Transport	536.75	Local transport
-16	3/8/2026	Expense	Utilities	357.19	Electricity bill
-17	6/4/2026	Expense	Salaries	9617.93	Staff wages
-18	5/8/2026	Income	Sales	10880.93	Retail sales
-19	9/5/2026	Income	Consulting	1909.08	Consulting engagement
-20	9/26/2026	Expense	Marketing	1688.08	Campaign expense
-21	1/22/2026	Expense	Transport	550.22	Delivery and logistics
-22	10/8/2026	Income	Sales	11509.58	Retail sales
-23	9/15/2026	Income	Services	2718.27	Service contract
-24	1/2/2026	Expense	Utilities	722.52	Internet and utilities
-25	8/26/2026	Expense	Software	181.3	Business software
-26	2/6/2026	Expense	Salaries	7753.81	Employee compensation
-27	10/4/2026	Expense	Transport	500.25	Delivery and logistics
-28	3/4/2026	Income	Services	4613.4	Monthly service fee
-29	12/18/2026	Expense	Rent	2448.19	Workspace lease
-30	3/3/2026	Expense	Office Supplies	435.43	Printing materials
-31	3/25/2026	Expense	Office Supplies	467.3	Printing materials
-32	6/23/2026	Income	Sales	2567.49	Online product sales
-33	11/8/2026	Income	Services	3349.51	Service contract
-34	9/13/2026	Expense	Software	509.36	Cloud service licence
-35	6/8/2026	Expense	Software	565.16	Software subscription
-36	11/1/2026	Expense	Transport	265.1	Delivery and logistics
-37	1/24/2026	Expense	Utilities	801.49	Water and heating
-38	3/3/2026	Income	Sales	10755.7	Retail sales
-39	8/6/2026	Expense	Software	378.72	Business software
-40	11/23/2026	Expense	Marketing	1880.05	Campaign expense
-41	12/23/2026	Income	Sales	4883.13	Online product sales
-42	12/18/2026	Expense	Salaries	10832.92	Staff wages
-43	2/4/2026	Expense	Rent	2247.12	Office rent
-44	3/8/2026	Expense	Rent	2831.1	Office rent
-45	7/4/2026	Expense	Utilities	690.81	Internet and utilities
-46	6/26/2026	Expense	Salaries	10509.17	Staff wages
-47	11/24/2026	Income	Services	4209.7	Project service revenue
-48	8/22/2026	Expense	Marketing	1973.05	Promotional materials
-49	3/17/2026	Expense	Transport	373.53	Local transport
-50	9/14/2026	Expense	Software	622.06	Business software
-51	12/23/2026	Income	Sales	4060.28	Online product sales
-52	5/18/2026	Expense	Salaries	7348.2	Employee compensation
-53	1/22/2026	Income	Sales	9312.01	Retail sales
-54	1/25/2026	Income	Sales	3996.2	Wholesale order
-55	11/26/2026	Income	Investments	1569.39	Portfolio distribution
-56	8/17/2026	Expense	Utilities	733.84	Water and heating
-57	8/25/2026	Expense	Salaries	8969.55	Monthly payroll
-58	2/15/2026	Expense	Rent	2581.62	Workspace lease
-59	9/20/2026	Expense	Transport	445.91	Business travel
-60	10/10/2026	Expense	Rent	2225.68	Workspace lease
-61	11/24/2026	Expense	Office Supplies	79.38	Office equipment supplies
-62	2/18/2026	Income	Sales	8276.78	Online product sales
-63	6/10/2026	Income	Sales	3099.94	Wholesale order
-64	10/23/2026	Expense	Utilities	347.83	Water and heating
-65	7/9/2026	Income	Investments	842.11	Investment dividend
-66	6/2/2026	Income	Services	7203.05	Service contract
-67	3/11/2026	Expense	Salaries	5960.53	Monthly payroll
-68	10/11/2026	Income	Sales	6437.93	Customer purchase
-69	2/19/2026	Income	Consulting	4970.22	Advisory project
-70	9/25/2026	Income	Consulting	5160.61	Consulting engagement
-71	6/14/2026	Income	Consulting	6054.79	Business consulting fee
-72	12/11/2026	Income	Services	6569.11	Monthly service fee
-73	9/25/2026	Income	Consulting	3640.34	Business consulting fee
-74	11/14/2026	Income	Services	996.16	Monthly service fee
-75	4/7/2026	Expense	Transport	406.07	Local transport
-76	6/28/2026	Income	Consulting	8205.88	Consulting engagement
-77	1/15/2026	Expense	Software	278.08	Business software
-78	6/8/2026	Expense	Office Supplies	136.64	Printing materials
-79	2/24/2026	Expense	Salaries	4521.09	Employee compensation
-80	11/21/2026	Income	Sales	11600.03	Customer purchase
-81	6/26/2026	Expense	Software	568.44	Software subscription
-82	4/18/2026	Income	Services	7446.25	Service contract
-83	1/14/2026	Income	Services	6230.07	Service contract
-84	5/8/2026	Income	Services	6031.62	Monthly service fee
-85	4/19/2026	Income	Sales	11342.25	Customer purchase
-86	5/23/2026	Expense	Salaries	8431.39	Staff wages
-87	9/16/2026	Expense	Marketing	836.81	Digital advertising
-88	4/15/2026	Expense	Salaries	9596.46	Staff wages
-89	6/9/2026	Income	Sales	3134.36	Online product sales
-90	7/26/2026	Expense	Marketing	1367.83	Promotional materials
-91	6/28/2026	Expense	Rent	2980.12	Workspace lease
-92	12/2/2026	Expense	Marketing	982.52	Campaign expense
-93	1/3/2026	Expense	Salaries	6381.02	Monthly payroll
-94	6/9/2026	Income	Sales	8269.23	Customer purchase
-95	3/16/2026	Income	Consulting	2329.84	Business consulting fee
-96	12/9/2026	Income	Services	2958.96	Service contract
-97	4/14/2026	Income	Sales	6624.32	Online product sales
-98	11/27/2026	Income	Consulting	5290.89	Business consulting fee
-99	12/9/2026	Income	Sales	9333.77	Wholesale order
-100	1/20/2026	Expense	Utilities	818.64	Water and heating
-101	4/1/2026	Expense	Office Supplies	115.73	Office equipment supplies
-102	5/18/2026	Expense	Utilities	694.25	Water and heating
-103	4/26/2026	Income	Sales	9227.78	Retail sales
-104	10/3/2026	Expense	Marketing	1787.28	Promotional materials
-105	8/19/2026	Income	Services	7634.64	Service contract
-106	3/12/2026	Income	Services	2411.72	Service contract
-107	4/15/2026	Income	Sales	3740.13	Online product sales
-108	5/18/2026	Expense	Rent	2307.04	Office rent
-109	4/24/2026	Expense	Salaries	4880.14	Employee compensation
-110	4/28/2026	Expense	Office Supplies	466.13	Stationery purchase
-111	2/21/2026	Income	Sales	6892.16	Customer purchase
-112	6/8/2026	Expense	Office Supplies	384.76	Stationery purchase
-113	7/19/2026	Expense	Transport	196.6	Local transport
-114	1/28/2026	Income	Services	3014.25	Service contract
-115	8/7/2026	Income	Services	4260.41	Project service revenue
-116	3/10/2026	Income	Consulting	8860.56	Business consulting fee
-117	7/22/2026	Income	Sales	6995.94	Wholesale order
-118	8/8/2026	Income	Sales	11510.4	Wholesale order
-119	12/10/2026	Expense	Rent	2212.27	Workspace lease
-120	1/3/2026	Income	Services	1141.55	Service contract
-121	5/11/2026	Income	Services	3179.98	Service contract
-122	9/13/2026	Income	Sales	10295.49	Retail sales
-123	8/8/2026	Expense	Utilities	218.67	Electricity bill
-124	7/2/2026	Income	Services	8374.98	Service contract
-125	6/2/2026	Income	Sales	11063.22	Retail sales
-126	8/17/2026	Income	Sales	2664.91	Wholesale order
-127	10/9/2026	Income	Consulting	2799.22	Advisory project
-128	2/24/2026	Income	Sales	3224.23	Wholesale order
-129	1/14/2026	Income	Consulting	2605	Advisory project
-130	4/26/2026	Expense	Marketing	2308.23	Promotional materials
-131	5/5/2026	Expense	Office Supplies	87.65	Office equipment supplies
-132	7/2/2026	Income	Consulting	2872.69	Business consulting fee
-133	1/13/2026	Expense	Utilities	929.3	Electricity bill
-134	11/11/2026	Expense	Utilities	694.51	Electricity bill
-135	9/15/2026	Income	Sales	5174.99	Customer purchase
-136	8/28/2026	Income	Sales	6646.39	Retail sales
-137	8/13/2026	Expense	Transport	337.27	Business travel
-138	5/6/2026	Income	Investments	676.52	Investment dividend
-139	7/13/2026	Income	Sales	8532.34	Wholesale order
-140	5/9/2026	Expense	Rent	2413.15	Office rent
-141	8/10/2026	Income	Sales	10304	Wholesale order
-142	2/10/2026	Expense	Software	254.11	Cloud service licence
-143	7/24/2026	Expense	Transport	709.98	Delivery and logistics
-144	10/20/2026	Expense	Software	150.67	Business software
-145	12/4/2026	Income	Sales	3764.36	Online product sales
-146	3/20/2026	Income	Sales	7182.27	Customer purchase
-147	12/16/2026	Income	Sales	7731.87	Wholesale order
-148	10/1/2026	Income	Investments	1237	Portfolio distribution
-149	3/17/2026	Income	Services	6817.56	Service contract
-150	5/6/2026	Income	Services	7380.67	Service contract
-151	3/10/2026	Income	Consulting	8518.66	Consulting engagement
-152	12/27/2026	Expense	Office Supplies	259.76	Stationery purchase
-153	9/11/2026	Income	Services	2682.15	Monthly service fee
-154	2/1/2026	Expense	Office Supplies	435.96	Printing materials
-155	7/26/2026	Income	Services	3527.22	Monthly service fee
-156	3/7/2026	Expense	Salaries	8848.36	Employee compensation
-157	12/10/2026	Income	Investments	4213.35	Investment dividend
-158	11/9/2026	Expense	Marketing	805.46	Promotional materials
-159	10/6/2026	Expense	Transport	601.12	Local transport
-160	2/21/2026	Income	Sales	5670.45	Online product sales
-161	7/18/2026	Expense	Salaries	9031.85	Monthly payroll
-162	5/19/2026	Income	Services	4086.11	Project service revenue
-163	5/7/2026	Income	Services	8003.77	Project service revenue
-164	4/27/2026	Income	Sales	11992.68	Retail sales
-165	1/12/2026	Income	Sales	5675.26	Wholesale order
-166	5/13/2026	Income	Services	2714.01	Service contract
-167	8/20/2026	Income	Sales	9814.74	Wholesale order
-168	12/19/2026	Expense	Rent	2349.2	Workspace lease
-169	12/28/2026	Expense	Transport	164.61	Local transport
-170	7/25/2026	Income	Sales	2508.09	Wholesale order
-171	1/9/2026	Income	Services	1090.08	Service contract
-172	11/25/2026	Expense	Salaries	7430.21	Staff wages
-173	2/25/2026	Income	Services	7305.67	Service contract
-174	9/7/2026	Income	Sales	3358.61	Retail sales
-175	3/13/2026	Expense	Transport	557.68	Delivery and logistics
-176	4/7/2026	Expense	Salaries	7656.67	Staff wages
-177	3/25/2026	Income	Consulting	8381	Business consulting fee
-178	2/11/2026	Income	Sales	2127.42	Customer purchase
-179	11/3/2026	Income	Services	5927.56	Project service revenue
-180	4/2/2026	Expense	Rent	2513.6	Workspace lease
-181	4/2/2026	Income	Sales	10611.13	Retail sales
-182	10/22/2026	Expense	Salaries	5320.44	Monthly payroll
-183	4/12/2026	Income	Sales	8521.62	Customer purchase
-184	2/5/2026	Income	Sales	11972.72	Customer purchase
-185	10/24/2026	Income	Consulting	5338.7	Business consulting fee
-186	1/12/2026	Expense	Software	147.59	Software subscription
-187	12/21/2026	Expense	Marketing	409.28	Promotional materials
-188	9/25/2026	Expense	Rent	2551.76	Workspace lease
-189	5/8/2026	Expense	Office Supplies	445.2	Office equipment supplies
-190	7/4/2026	Income	Services	8380.19	Monthly service fee
-191	9/5/2026	Expense	Transport	643.14	Delivery and logistics
-192	5/19/2026	Income	Sales	8135.82	Retail sales
-193	7/22/2026	Expense	Salaries	7303.43	Staff wages
-194	7/22/2026	Expense	Office Supplies	273.28	Office equipment supplies
-195	6/14/2026	Expense	Office Supplies	412.95	Stationery purchase
-196	8/25/2026	Expense	Office Supplies	313.91	Office equipment supplies
-197	4/8/2026	Income	Services	3016.94	Service contract
-198	10/25/2026	Income	Consulting	6935.44	Consulting engagement
-199	10/14/2026	Income	Services	1538	Service contract
-200	10/14/2026	Income	Sales	11502.28	Wholesale order
+1,2026-09-19,Expense,Utilities,878.34,Internet and utilities
+2,2026-11-02,Income,Consulting,6180.21,Advisory project
+3,2026-10-20,Expense,Software,560.18,Software subscription
+4,2026-06-19,Income,Services,7242.92,Project service revenue
+5,2026-01-18,Income,Sales,7940.59,Online product sales
+6,2026-08-01,Income,Sales,3831.13,Retail sales
+7,2026-08-26,Income,Services,7748.97,Project service revenue
+8,2026-02-14,Expense,Utilities,789.9,Internet and utilities
+9,2026-07-13,Expense,Salaries,8822.04,Employee compensation
+10,2026-05-26,Expense,Salaries,10895.05,Employee compensation
+11,2026-07-10,Income,Consulting,5250.67,Consulting engagement
+12,2026-02-19,Income,Sales,3952.03,Wholesale order
+13,2026-11-26,Expense,Transport,408.85,Business travel
+14,2026-11-16,Expense,Marketing,948.78,Digital advertising
+15,2026-02-18,Expense,Transport,536.75,Local transport
+16,2026-03-08,Expense,Utilities,357.19,Electricity bill
+17,2026-06-04,Expense,Salaries,9617.93,Staff wages
+18,2026-05-08,Income,Sales,10880.93,Retail sales
+19,2026-09-05,Income,Consulting,1909.08,Consulting engagement
+20,2026-09-26,Expense,Marketing,1688.08,Campaign expense
+21,2026-01-22,Expense,Transport,550.22,Delivery and logistics
+22,2026-10-08,Income,Sales,11509.58,Retail sales
+23,2026-09-15,Income,Services,2718.27,Service contract
+24,2026-01-02,Expense,Utilities,722.52,Internet and utilities
+25,2026-08-26,Expense,Software,181.3,Business software
+26,2026-02-06,Expense,Salaries,7753.81,Employee compensation
+27,2026-10-04,Expense,Transport,500.25,Delivery and logistics
+28,2026-03-04,Income,Services,4613.4,Monthly service fee
+29,2026-12-18,Expense,Rent,2448.19,Workspace lease
+30,2026-03-03,Expense,Office Supplies,435.43,Printing materials
+31,2026-03-25,Expense,Office Supplies,467.3,Printing materials
+32,2026-06-23,Income,Sales,2567.49,Online product sales
+33,2026-11-08,Income,Services,3349.51,Service contract
+34,2026-09-13,Expense,Software,509.36,Cloud service licence
+35,2026-06-08,Expense,Software,565.16,Software subscription
+36,2026-11-01,Expense,Transport,265.1,Delivery and logistics
+37,2026-01-24,Expense,Utilities,801.49,Water and heating
+38,2026-03-03,Income,Sales,10755.7,Retail sales
+39,2026-08-06,Expense,Software,378.72,Business software
+40,2026-11-23,Expense,Marketing,1880.05,Campaign expense
+41,2026-12-23,Income,Sales,4883.13,Online product sales
+42,2026-12-18,Expense,Salaries,10832.92,Staff wages
+43,2026-02-04,Expense,Rent,2247.12,Office rent
+44,2026-03-08,Expense,Rent,2831.1,Office rent
+45,2026-07-04,Expense,Utilities,690.81,Internet and utilities
+46,2026-06-26,Expense,Salaries,10509.17,Staff wages
+47,2026-11-24,Income,Services,4209.7,Project service revenue
+48,2026-08-22,Expense,Marketing,1973.05,Promotional materials
+49,2026-03-17,Expense,Transport,373.53,Local transport
+50,2026-09-14,Expense,Software,622.06,Business software
+51,2026-12-23,Income,Sales,4060.28,Online product sales
+52,2026-05-18,Expense,Salaries,7348.2,Employee compensation
+53,2026-01-22,Income,Sales,9312.01,Retail sales
+54,2026-01-25,Income,Sales,3996.2,Wholesale order
+55,2026-11-26,Income,Investments,1569.39,Portfolio distribution
+56,2026-08-17,Expense,Utilities,733.84,Water and heating
+57,2026-08-25,Expense,Salaries,8969.55,Monthly payroll
+58,2026-02-15,Expense,Rent,2581.62,Workspace lease
+59,2026-09-20,Expense,Transport,445.91,Business travel
+60,2026-10-10,Expense,Rent,2225.68,Workspace lease
+61,2026-11-24,Expense,Office Supplies,79.38,Office equipment supplies
+62,2026-02-18,Income,Sales,8276.78,Online product sales
+63,2026-06-10,Income,Sales,3099.94,Wholesale order
+64,2026-10-23,Expense,Utilities,347.83,Water and heating
+65,2026-07-09,Income,Investments,842.11,Investment dividend
+66,2026-06-02,Income,Services,7203.05,Service contract
+67,2026-03-11,Expense,Salaries,5960.53,Monthly payroll
+68,2026-10-11,Income,Sales,6437.93,Customer purchase
+69,2026-02-19,Income,Consulting,4970.22,Advisory project
+70,2026-09-25,Income,Consulting,5160.61,Consulting engagement
+71,2026-06-14,Income,Consulting,6054.79,Business consulting fee
+72,2026-12-11,Income,Services,6569.11,Monthly service fee
+73,2026-09-25,Income,Consulting,3640.34,Business consulting fee
+74,2026-11-14,Income,Services,996.16,Monthly service fee
+75,2026-04-07,Expense,Transport,406.07,Local transport
+76,2026-06-28,Income,Consulting,8205.88,Consulting engagement
+77,2026-01-15,Expense,Software,278.08,Business software
+78,2026-06-08,Expense,Office Supplies,136.64,Printing materials
+79,2026-02-24,Expense,Salaries,4521.09,Employee compensation
+80,2026-11-21,Income,Sales,11600.03,Customer purchase
+81,2026-06-26,Expense,Software,568.44,Software subscription
+82,2026-04-18,Income,Services,7446.25,Service contract
+83,2026-01-14,Income,Services,6230.07,Service contract
+84,2026-05-08,Income,Services,6031.62,Monthly service fee
+85,2026-04-19,Income,Sales,11342.25,Customer purchase
+86,2026-05-23,Expense,Salaries,8431.39,Staff wages
+87,2026-09-16,Expense,Marketing,836.81,Digital advertising
+88,2026-04-15,Expense,Salaries,9596.46,Staff wages
+89,2026-06-09,Income,Sales,3134.36,Online product sales
+90,2026-07-26,Expense,Marketing,1367.83,Promotional materials
+91,2026-06-28,Expense,Rent,2980.12,Workspace lease
+92,2026-12-02,Expense,Marketing,982.52,Campaign expense
+93,2026-01-03,Expense,Salaries,6381.02,Monthly payroll
+94,2026-06-09,Income,Sales,8269.23,Customer purchase
+95,2026-03-16,Income,Consulting,2329.84,Business consulting fee
+96,2026-12-09,Income,Services,2958.96,Service contract
+97,2026-04-14,Income,Sales,6624.32,Online product sales
+98,2026-11-27,Income,Consulting,5290.89,Business consulting fee
+99,2026-12-09,Income,Sales,9333.77,Wholesale order
+100,2026-01-20,Expense,Utilities,818.64,Water and heating
+101,2026-04-01,Expense,Office Supplies,115.73,Office equipment supplies
+102,2026-05-18,Expense,Utilities,694.25,Water and heating
+103,2026-04-26,Income,Sales,9227.78,Retail sales
+104,2026-10-03,Expense,Marketing,1787.28,Promotional materials
+105,2026-08-19,Income,Services,7634.64,Service contract
+106,2026-03-12,Income,Services,2411.72,Service contract
+107,2026-04-15,Income,Sales,3740.13,Online product sales
+108,2026-05-18,Expense,Rent,2307.04,Office rent
+109,2026-04-24,Expense,Salaries,4880.14,Employee compensation
+110,2026-04-28,Expense,Office Supplies,466.13,Stationery purchase
+111,2026-02-21,Income,Sales,6892.16,Customer purchase
+112,2026-06-08,Expense,Office Supplies,384.76,Stationery purchase
+113,2026-07-19,Expense,Transport,196.6,Local transport
+114,2026-01-28,Income,Services,3014.25,Service contract
+115,2026-08-07,Income,Services,4260.41,Project service revenue
+116,2026-03-10,Income,Consulting,8860.56,Business consulting fee
+117,2026-07-22,Income,Sales,6995.94,Wholesale order
+118,2026-08-08,Income,Sales,11510.4,Wholesale order
+119,2026-12-10,Expense,Rent,2212.27,Workspace lease
+120,2026-01-03,Income,Services,1141.55,Service contract
+121,2026-05-11,Income,Services,3179.98,Service contract
+122,2026-09-13,Income,Sales,10295.49,Retail sales
+123,2026-08-08,Expense,Utilities,218.67,Electricity bill
+124,2026-07-02,Income,Services,8374.98,Service contract
+125,2026-06-02,Income,Sales,11063.22,Retail sales
+126,2026-08-17,Income,Sales,2664.91,Wholesale order
+127,2026-10-09,Income,Consulting,2799.22,Advisory project
+128,2026-02-24,Income,Sales,3224.23,Wholesale order
+129,2026-01-14,Income,Consulting,2605.0,Advisory project
+130,2026-04-26,Expense,Marketing,2308.23,Promotional materials
+131,2026-05-05,Expense,Office Supplies,87.65,Office equipment supplies
+132,2026-07-02,Income,Consulting,2872.69,Business consulting fee
+133,2026-01-13,Expense,Utilities,929.3,Electricity bill
+134,2026-11-11,Expense,Utilities,694.51,Electricity bill
+135,2026-09-15,Income,Sales,5174.99,Customer purchase
+136,2026-08-28,Income,Sales,6646.39,Retail sales
+137,2026-08-13,Expense,Transport,337.27,Business travel
+138,2026-05-06,Income,Investments,676.52,Investment dividend
+139,2026-07-13,Income,Sales,8532.34,Wholesale order
+140,2026-05-09,Expense,Rent,2413.15,Office rent
+141,2026-08-10,Income,Sales,10304.0,Wholesale order
+142,2026-02-10,Expense,Software,254.11,Cloud service licence
+143,2026-07-24,Expense,Transport,709.98,Delivery and logistics
+144,2026-10-20,Expense,Software,150.67,Business software
+145,2026-12-04,Income,Sales,3764.36,Online product sales
+146,2026-03-20,Income,Sales,7182.27,Customer purchase
+147,2026-12-16,Income,Sales,7731.87,Wholesale order
+148,2026-10-01,Income,Investments,1237.0,Portfolio distribution
+149,2026-03-17,Income,Services,6817.56,Service contract
+150,2026-05-06,Income,Services,7380.67,Service contract
+151,2026-03-10,Income,Consulting,8518.66,Consulting engagement
+152,2026-12-27,Expense,Office Supplies,259.76,Stationery purchase
+153,2026-09-11,Income,Services,2682.15,Monthly service fee
+154,2026-02-01,Expense,Office Supplies,435.96,Printing materials
+155,2026-07-26,Income,Services,3527.22,Monthly service fee
+156,2026-03-07,Expense,Salaries,8848.36,Employee compensation
+157,2026-12-10,Income,Investments,4213.35,Investment dividend
+158,2026-11-09,Expense,Marketing,805.46,Promotional materials
+159,2026-10-06,Expense,Transport,601.12,Local transport
+160,2026-02-21,Income,Sales,5670.45,Online product sales
+161,2026-07-18,Expense,Salaries,9031.85,Monthly payroll
+162,2026-05-19,Income,Services,4086.11,Project service revenue
+163,2026-05-07,Income,Services,8003.77,Project service revenue
+164,2026-04-27,Income,Sales,11992.68,Retail sales
+165,2026-01-12,Income,Sales,5675.26,Wholesale order
+166,2026-05-13,Income,Services,2714.01,Service contract
+167,2026-08-20,Income,Sales,9814.74,Wholesale order
+168,2026-12-19,Expense,Rent,2349.2,Workspace lease
+169,2026-12-28,Expense,Transport,164.61,Local transport
+170,2026-07-25,Income,Sales,2508.09,Wholesale order
+171,2026-01-09,Income,Services,1090.08,Service contract
+172,2026-11-25,Expense,Salaries,7430.21,Staff wages
+173,2026-02-25,Income,Services,7305.67,Service contract
+174,2026-09-07,Income,Sales,3358.61,Retail sales
+175,2026-03-13,Expense,Transport,557.68,Delivery and logistics
+176,2026-04-07,Expense,Salaries,7656.67,Staff wages
+177,2026-03-25,Income,Consulting,8381.0,Business consulting fee
+178,2026-02-11,Income,Sales,2127.42,Customer purchase
+179,2026-11-03,Income,Services,5927.56,Project service revenue
+180,2026-04-02,Expense,Rent,2513.6,Workspace lease
+181,2026-04-02,Income,Sales,10611.13,Retail sales
+182,2026-10-22,Expense,Salaries,5320.44,Monthly payroll
+183,2026-04-12,Income,Sales,8521.62,Customer purchase
+184,2026-02-05,Income,Sales,11972.72,Customer purchase
+185,2026-10-24,Income,Consulting,5338.7,Business consulting fee
+186,2026-01-12,Expense,Software,147.59,Software subscription
+187,2026-12-21,Expense,Marketing,409.28,Promotional materials
+188,2026-09-25,Expense,Rent,2551.76,Workspace lease
+189,2026-05-08,Expense,Office Supplies,445.2,Office equipment supplies
+190,2026-07-04,Income,Services,8380.19,Monthly service fee
+191,2026-09-05,Expense,Transport,643.14,Delivery and logistics
+192,2026-05-19,Income,Sales,8135.82,Retail sales
+193,2026-07-22,Expense,Salaries,7303.43,Staff wages
+194,2026-07-22,Expense,Office Supplies,273.28,Office equipment supplies
+195,2026-06-14,Expense,Office Supplies,412.95,Stationery purchase
+196,2026-08-25,Expense,Office Supplies,313.91,Office equipment supplies
+197,2026-04-08,Income,Services,3016.94,Service contract
+198,2026-10-25,Income,Consulting,6935.44,Consulting engagement
+199,2026-10-14,Income,Services,1538.0,Service contract
+200,2026-10-14,Income,Sales,11502.28,Wholesale order
+
+
+
+
+
+
+
+
+
+
